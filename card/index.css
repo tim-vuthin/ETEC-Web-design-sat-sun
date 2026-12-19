@@ -1,0 +1,21 @@
+body{
+    margin: 0%;
+    padding: 0%;
+}
+
+.box-model{
+    width: 400px;
+    height: 500px;
+
+    background-color: rgb(191, 182, 182);
+
+    margin: 60px auto;
+
+    border-bottom: 10px solid red;
+    border-top: 10px double blue;
+    border-left: 10px dotted orange;
+    border-right: 10px dashed green;
+
+    border-top-right-radius: 20px;
+    border-top-left-radius: 20px;
+}
